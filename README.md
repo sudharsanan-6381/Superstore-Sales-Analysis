@@ -47,4 +47,4 @@ data analysis and visualization.
 ![Monthly Sales Trend](download.png)
 
 ### Discount vs Profit
-![Discount vs Profit](Discountvsprofit.png)
+![Discount vs Profit](Discount vs profit.png)
