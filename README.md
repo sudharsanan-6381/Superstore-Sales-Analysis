@@ -44,7 +44,7 @@ data analysis and visualization.
 ## Project Output
 
 ### Monthly Sales Trend
-![Monthly Sales Trend](monthly_sales.png)
+![Monthly Sales Trend](download.png)
 
 ### Discount vs Profit
-![Discount vs Profit](discount_profit.png)
+![Discount vs Profit](download(1).png)
