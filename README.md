@@ -41,3 +41,10 @@ This project helps understand sales trends,
 profitability and business performance using
 data analysis and visualization.
 
+## Project Output
+
+### Monthly Sales Trend
+![Monthly Sales Trend](monthly_sales.png)
+
+### Discount vs Profit
+![Discount vs Profit](discount_profit.png)
